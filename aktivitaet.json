@@ -2,14 +2,6 @@
  "_hinweis": "Commits pro Tag aus Maxis Projekt-Repos (ohne automatische Spiegel). Nur Zahlen.",
  "tage": [
   {
-   "d": "2026-10-08",
-   "n": 30
-  },
-  {
-   "d": "2026-10-09",
-   "n": 3
-  },
-  {
    "d": "2026-10-10",
    "n": 7
   },
@@ -335,9 +327,17 @@
   },
   {
    "d": "2026-12-30",
-   "n": 591
+   "n": 606
+  },
+  {
+   "d": "2026-12-31",
+   "n": 28
+  },
+  {
+   "d": "2027-01-01",
+   "n": 22
   }
  ],
- "gesamt": 65919,
- "letzterCommit": "2026-12-30T22:06:37+01:00"
+ "gesamt": 65951,
+ "letzterCommit": "2027-01-01T16:24:00+01:00"
 }
